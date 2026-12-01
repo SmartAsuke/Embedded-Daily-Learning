@@ -1,2 +1,16 @@
 # Embedded-Daily-Learning
-My daily learning journey in embedded software engineering, C/C++, STM32, Linux and AI-assisted development.
+
+My daily learning journey.
+
+## Learning Goals
+
+- C
+- STM32
+- Linux
+
+### 2026-12-01
+
+- Created GitHub repository.
+- Installed and configured Git.
+- Cloned remote repository.
+- Learned Git basic workflow.
