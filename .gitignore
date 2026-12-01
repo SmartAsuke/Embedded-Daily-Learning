@@ -1,0 +1,39 @@
+
+# ==============================
+# Compiled files
+# ==============================
+
+*.o
+*.obj
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+*.crf
+*.dep
+
+# ==============================
+# Keil generated directories
+# ==============================
+
+Objects/
+Listings/
+
+# ==============================
+# IDE temporary files
+# ==============================
+
+*.bak
+*.tmp
+*.uvguix.*
+
+# ==============================
+# Operating system files
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
