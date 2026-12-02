@@ -2,7 +2,7 @@
 
 ## System Configuration
 
-SystemMode = BASELINE
+SystemMode = MAIN
 
 ## Purpose
 
