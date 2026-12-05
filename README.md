@@ -30,9 +30,3 @@ Learn by building, document by practicing,
 and improve through continuous iteration.
 
 
-### 2026-12-01
-
-- Created GitHub repository.
-- Installed and configured Git.
-- Cloned remote repository.
-- Learned Git basic workflow.
