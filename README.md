@@ -1,29 +1,33 @@
-
 # Embedded Daily Learning
 
-My learning journey in embedded software engineering.
+我的嵌软开发学习记录与实践仓库。
 
-## About This Repository
+## 关于本仓库
 
-This repository records my continuous learning and
-practical exercises in embedded software development.
+本仓库用于记录自己嵌入式软件开发相关知识的持续学习、代码实践和技术总结。
 
-## Learning Roadmap
+## 学习路线
 
-| Domain | Topics |
+| 学习领域 | 主要内容 |
 |---|---|
-| C | Pointers, Memory, Data Structures |
-| STM32 | GPIO, UART, I2C, SPI, DMA |
-| Linux | Shell, System Programming |
+| C 语言 | 指针、内存管理、数据结构、算法 |
+| STM32 | GPIO、UART、I2C、SPI、DMA、外设驱动 |
+| Linux | Shell、Linux 系统编程、开发环境 |
+| Git | 版本控制、分支管理、协作开发 |
 
-## Repository Structure
+## 仓库结构
 
-- `C/` - C language fundamentals
-- `STM32/` - STM32 development
-- `Linux/` - Linux learning
-- `Daily-Log/` - Daily learning records
-- `docs/` - Technical documentation
+```text
+Embedded-Daily-Learning/
+│
+├── C/              # C 语言基础与编程实践
+├── STM32/          # STM32 开发与外设驱动
+├── Linux/          # Linux 学习与实践
+├── Daily-Log/      # 每日学习记录
+└── docs/           # 技术文档与学习笔记
+```
 
-## Learning Philosophy
+## 学习理念
 
-Learn by building, document by practicing,and improve through continuous iteration.
+**续火花，续火花，绿格里面写年华~**
+
