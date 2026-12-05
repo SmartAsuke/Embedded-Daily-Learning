@@ -13,7 +13,7 @@ practical exercises in embedded software development.
 | Domain | Topics |
 |---|---|
 | C | Pointers, Memory, Data Structures |
-| STM32 | GPIO, UART, SPI, I2C, DMA |
+| STM32 | GPIO, UART, I2C, SPI, DMA |
 | Linux | Shell, System Programming |
 
 ## Repository Structure
@@ -26,7 +26,4 @@ practical exercises in embedded software development.
 
 ## Learning Philosophy
 
-Learn by building, document by practicing,
-and improve through continuous iteration.
-
-
+Learn by building, document by practicing,and improve through continuous iteration.
