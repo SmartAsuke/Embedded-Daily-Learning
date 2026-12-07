@@ -23,11 +23,9 @@ Embedded-Daily-Learning/
 ├── C/              # C 语言基础与编程实践
 ├── STM32/          # STM32 开发与外设驱动
 ├── Linux/          # Linux 学习与实践
-├── Daily-Log/      # 每日学习记录
 └── docs/           # 技术文档与学习笔记
 ```
 
 ## 学习理念
 
 **续火花，续火花，绿格里面写年华~**
-
